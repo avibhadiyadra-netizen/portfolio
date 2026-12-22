@@ -37,7 +37,7 @@ const PROJECTS = [
     "name": "Stevenson Memorial Hospital",
     "value_cad": 200000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Pomerleau",
     "sector": "Healthcare",
     "description": "Hospital expansion and modernization: healthcare MEP and medical gas systems",
     "delivery": "GMP / Lump Sum"
@@ -77,11 +77,21 @@ const PROJECTS = [
     "shortName": "YRT Bus Facility"
   },
   {
+    "id": "added-dundas",
+    "name": "1113–1125 Dundas St. W., Toronto",
+    "value_cad": 60000000,
+    "approximate": true,
+    "employer": "Pomerleau",
+    "sector": "Residential",
+    "description": "10-storey mass timber rental building with 74 homes, including at least 17 affordable homes",
+    "delivery": "Construction Management"
+  },
+  {
     "id": "original-07",
     "name": "Innovation Centre, 154 Wicksteed Ave, Toronto",
     "value_cad": 60000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Prime Design Build",
     "sector": "Laboratory & R&D",
     "description": "100,000 sf laboratory and R&D facility with lab ventilation and specialty MEP",
     "delivery": "Design-Build"
@@ -91,7 +101,7 @@ const PROJECTS = [
     "name": "Downsview Servicing & Civil Works",
     "value_cad": 20000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Pomerleau",
     "sector": "Civil & Infrastructure",
     "description": "Site servicing and civil infrastructure package: underground utilities, roads and grading",
     "delivery": "GMP / Lump Sum"
@@ -111,19 +121,50 @@ const PROJECTS = [
     "name": "Archive One",
     "value_cad": 20000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Pomerleau",
     "sector": "Institutional",
     "description": "High-security, climate-controlled 280,000 sf archive and data storage facility",
     "delivery": "Design-Build"
   },
   {
     "id": "added-provincial",
-    "name": "Provincial Court & Administration Facility",
-    "value_cad": 20000000,
+    "name": "Caledon Courthouse",
+    "value_cad": 25000000,
     "approximate": false,
     "employer": "Pomerleau",
     "sector": "Institutional",
     "description": "Court and administration facility",
+    "delivery": "Lump Sum",
+    "alias": "Provincial Court & Administration Facility"
+  },
+  {
+    "id": "added-shelter",
+    "name": "Toronto Shelter",
+    "value_cad": 22000000,
+    "approximate": false,
+    "employer": "Pomerleau",
+    "sector": "Institutional",
+    "description": "Shelter facility",
+    "delivery": "Not specified"
+  },
+  {
+    "id": "added-firestation",
+    "name": "Fire Station 9, Pickering",
+    "value_cad": 12000000,
+    "approximate": false,
+    "employer": "Pomerleau",
+    "sector": "Institutional",
+    "description": "Fire station",
+    "delivery": "Not specified"
+  },
+  {
+    "id": "added-amazon",
+    "name": "Amazon Warehouse Renovation",
+    "value_cad": 5000000,
+    "approximate": false,
+    "employer": "Pomerleau",
+    "sector": "Industrial",
+    "description": "Warehouse renovation",
     "delivery": "Lump Sum"
   },
   {
@@ -131,7 +172,7 @@ const PROJECTS = [
     "name": "Stouffville Medical Arts, ON",
     "value_cad": 20000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Prime Design Build",
     "sector": "Healthcare",
     "description": "25,000 sf medical office building",
     "delivery": "Construction Management"
@@ -141,7 +182,7 @@ const PROJECTS = [
     "name": "Boxgrove Bld & Site Work",
     "value_cad": 15000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Prime Design Build",
     "sector": "Industrial",
     "description": "Smart storage facility and site works",
     "delivery": "Design-Bid-Build"
@@ -151,7 +192,7 @@ const PROJECTS = [
     "name": "78 Railside Road Renovation",
     "value_cad": 10000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Prime Design Build",
     "sector": "Industrial",
     "description": "Industrial facility upgrade and renovation: structural, electrical and mechanical systems",
     "delivery": "Construction Management"
@@ -161,7 +202,7 @@ const PROJECTS = [
     "name": "JP Development - Earthworks",
     "value_cad": 6000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Prime Design Build",
     "sector": "Industrial",
     "description": "Mass excavation and grading",
     "delivery": "Design-Bid-Build"
@@ -177,11 +218,21 @@ const PROJECTS = [
     "delivery": "EPC"
   },
   {
+    "id": "added-ews2",
+    "name": "EWS-II Housing (PMAY), Surat, India",
+    "value_cad": null,
+    "approximate": false,
+    "employer": "Shree Ganesh Corporation",
+    "sector": "Residential",
+    "description": "Public housing for Surat Municipal Corporation: 12 buildings, ground plus 10 storeys",
+    "delivery": "Not specified"
+  },
+  {
     "id": "original-01",
     "name": "591 Finch Avenue, Toronto",
     "value_cad": 60000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Prime Design Build",
     "sector": "Residential",
     "description": "12-storey, 90,000 sf apartment building",
     "delivery": "Design-Bid-Build"
@@ -212,9 +263,9 @@ const PROJECTS = [
     "name": "Conant Place, Oshawa",
     "value_cad": 20000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Prime Design Build",
     "sector": "Residential",
-    "description": "Three-storey affordable housing, 55,000 sf",
+    "description": "Three-storey seniors affordable housing, 54 units, 55,000 sf",
     "delivery": "Design-Bid-Build"
   },
   {
@@ -239,20 +290,30 @@ const PROJECTS = [
   },
   {
     "id": "original-16",
-    "name": "Shopper Drug Mart, New Liskeard",
+    "name": "Shoppers Drug Mart, New Liskeard",
     "value_cad": 4000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Everest Masonry",
     "sector": "Commercial",
     "description": "Retail store renovation",
     "delivery": "Design-Bid-Build"
+  },
+  {
+    "id": "added-bracebridge",
+    "name": "Hotel, Bracebridge",
+    "value_cad": 10000000,
+    "approximate": true,
+    "employer": "Everest Masonry",
+    "sector": "Commercial",
+    "description": "Hotel project: masonry estimating",
+    "delivery": "Not specified"
   },
   {
     "id": "original-17",
     "name": "Niagara Falls Townhouses, Thorold",
     "value_cad": 20000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Everest Masonry",
     "sector": "Residential",
     "description": "Townhouses within a mixed development",
     "delivery": "Design-Bid-Build"
@@ -269,7 +330,7 @@ const PROJECTS = [
   },
   {
     "id": "original-19",
-    "name": "Pentangushene Restoration Project",
+    "name": "Penetanguishene Restoration Project",
     "value_cad": 2000000,
     "approximate": false,
     "employer": null,
