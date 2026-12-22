@@ -3,13 +3,14 @@ Equinix Data Center Fit-Out,Mission-Critical,Construction Management,,80000000,F
 Equinix TR7 Data Center,Mission-Critical,Construction Management,,20000000,False,Pomerleau,Data center project: critical power and cooling infrastructure
 Barrie Data Center,Mission-Critical,Lump Sum,Preconstruction,100000000,False,Pomerleau,"Data center preconstruction: critical power, cooling and site infrastructure"
 Stevenson Memorial Hospital,Healthcare,GMP / Lump Sum,,200000000,False,Pomerleau,Hospital expansion and modernization: healthcare MEP and medical gas systems
+"Uxbridge Hospital, Oak Valley Health",Healthcare,Design-Bid-Build,Tender,,False,Pomerleau,"New hospital, tender stage"
 OPP Buildings and Parking Garage,Institutional,Design-Build,,170000000,True,Pomerleau,Police buildings and structured parking garage
 McMichael Art Gallery Renovation,Cultural,Construction Management,,150000000,False,Pomerleau,Art gallery renovation with museum-grade climate control
 YRT Bus Facility Redevelopment,Transit,Lump Sum,,80000000,False,Pomerleau,Bus maintenance and storage facility redevelopment
 "1113–1125 Dundas St. W., Toronto",Residential,Construction Management,,60000000,True,Pomerleau,"10-storey mass timber rental building with 74 homes, including at least 17 affordable homes"
 "Innovation Centre, 154 Wicksteed Ave, Toronto",Laboratory & R&D,Design-Build,,60000000,False,Prime Design Build,"100,000 sf laboratory and R&D facility with lab ventilation and specialty MEP"
 Downsview Servicing & Civil Works,Civil & Infrastructure,GMP / Lump Sum,,20000000,False,Pomerleau,"Site servicing and civil infrastructure package: underground utilities, roads and grading"
-"Royal Titanium, Surat, India",Industrial,Construction Management,,20000000,False,,Industrial facility: structural steel framing and process utilities
+"Royal Titanium, Surat, India",Commercial,Construction Management,,,False,Shree Parth Infracorp,Commercial building with shops for a private developer
 Archive One,Institutional,Design-Build,,20000000,False,Pomerleau,"High-security, climate-controlled 280,000 sf archive and data storage facility"
 Caledon Courthouse,Institutional,Lump Sum,,25000000,False,Pomerleau,Court and administration facility
 Toronto Shelter,Institutional,Not specified,,22000000,False,Pomerleau,Shelter facility
@@ -19,8 +20,8 @@ Amazon Warehouse Renovation,Industrial,Lump Sum,,5000000,False,Pomerleau,Warehou
 Boxgrove Bld & Site Work,Industrial,Design-Bid-Build,,15000000,False,Prime Design Build,Smart storage facility and site works
 78 Railside Road Renovation,Industrial,Construction Management,,10000000,False,Prime Design Build,"Industrial facility upgrade and renovation: structural, electrical and mechanical systems"
 JP Development - Earthworks,Industrial,Design-Bid-Build,,6000000,False,Prime Design Build,Mass excavation and grading
-"EWS-I Flats & Shops, India",Residential,EPC,,70000000,False,,Residential and retail development with ten towers
-"EWS-II Housing (PMAY), Surat, India",Residential,Not specified,,,False,Shree Ganesh Corporation,"Public housing for Surat Municipal Corporation: 12 buildings, ground plus 10 storeys"
+"EWS-I Flats & Shops, Surat, India",Residential,EPC,,16000000,False,Shree Ganesh Corporation,Public housing with retail units under PMAY
+"EWS-II Housing (PMAY), Surat, India",Residential,EPC,,24000000,False,Shree Ganesh Corporation,"Public housing for Surat Municipal Corporation: 1,188 flats in 12 buildings, ground plus 10 storeys"
 "591 Finch Avenue, Toronto",Residential,Design-Bid-Build,,60000000,False,Prime Design Build,"12-storey, 90,000 sf apartment building"
 "Inn from the Cold, Newmarket",Residential,Design-Build,,10000000,False,,"Three-storey shelter and affordable housing, 25,000 sf"
 "Gabriel Dumont, Metro Toronto",Residential,Not specified,Pre-qualification / CCDC 2,40000000,False,,Six-storey affordable housing

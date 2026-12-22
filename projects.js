@@ -43,6 +43,17 @@ const PROJECTS = [
     "delivery": "GMP / Lump Sum"
   },
   {
+    "id": "added-uxbridge",
+    "name": "Uxbridge Hospital, Oak Valley Health",
+    "value_cad": null,
+    "approximate": false,
+    "employer": "Pomerleau",
+    "sector": "Healthcare",
+    "description": "New hospital, tender stage",
+    "delivery": "Design-Bid-Build",
+    "stage": "Tender"
+  },
+  {
     "id": "added-opp",
     "name": "OPP Buildings and Parking Garage",
     "value_cad": 170000000,
@@ -109,11 +120,11 @@ const PROJECTS = [
   {
     "id": "original-21",
     "name": "Royal Titanium, Surat, India",
-    "value_cad": 20000000,
+    "value_cad": null,
     "approximate": false,
-    "employer": null,
-    "sector": "Industrial",
-    "description": "Industrial facility: structural steel framing and process utilities",
+    "employer": "Shree Parth Infracorp",
+    "sector": "Commercial",
+    "description": "Commercial building with shops for a private developer",
     "delivery": "Construction Management"
   },
   {
@@ -209,23 +220,23 @@ const PROJECTS = [
   },
   {
     "id": "original-22",
-    "name": "EWS-I Flats & Shops, India",
-    "value_cad": 70000000,
+    "name": "EWS-I Flats & Shops, Surat, India",
+    "value_cad": 16000000,
     "approximate": false,
-    "employer": null,
+    "employer": "Shree Ganesh Corporation",
     "sector": "Residential",
-    "description": "Residential and retail development with ten towers",
+    "description": "Public housing with retail units under PMAY",
     "delivery": "EPC"
   },
   {
     "id": "added-ews2",
     "name": "EWS-II Housing (PMAY), Surat, India",
-    "value_cad": null,
+    "value_cad": 24000000,
     "approximate": false,
     "employer": "Shree Ganesh Corporation",
     "sector": "Residential",
-    "description": "Public housing for Surat Municipal Corporation: 12 buildings, ground plus 10 storeys",
-    "delivery": "Not specified"
+    "description": "Public housing for Surat Municipal Corporation: 1,188 flats in 12 buildings, ground plus 10 storeys",
+    "delivery": "EPC"
   },
   {
     "id": "original-01",
